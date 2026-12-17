@@ -1,0 +1,7 @@
+pillow>=10.0
+psutil>=5.9
+pynput>=1.7
+pystray>=0.19
+uiautomation>=2.0
+watchdog>=4.0
+pywin32>=306

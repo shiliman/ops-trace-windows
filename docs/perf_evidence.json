@@ -1,0 +1,25 @@
+{
+  "method": "同一 Windows 机器、同一采集器，对后台采集进程逐秒取 psutil cpu_percent（单逻辑核=100%）。旧版取 wall 7.10–38.37s；新版取 wall 3.03–30.19s，均剔除启动尖峰和退出阶段。负载为空闲轮询，未覆盖持续输入/UIA/大量文件操作。",
+  "baseline_first_optimized": {
+    "n": 32,
+    "avg_pct": 8.278,
+    "min_pct": 1.538,
+    "max_pct": 26.562,
+    "wall_start": 7.1,
+    "wall_end": 38.37,
+    "duration_recorded": 43.41,
+    "exit": 0
+  },
+  "current": {
+    "n": 28,
+    "avg_pct": 3.776,
+    "min_pct": 0.0,
+    "max_pct": 10.938,
+    "wall_start": 3.03,
+    "wall_end": 30.19,
+    "duration_recorded": 36.22,
+    "exit": 0
+  },
+  "reduction_pct": 54.4,
+  "speedup_ratio": 2.19
+}

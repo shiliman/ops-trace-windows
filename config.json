@@ -1,0 +1,78 @@
+{
+  "version": 1,
+  "capture": {
+    "mouse": true,
+    "keyboard_activity": true,
+    "window_focus": true,
+    "uia_targets": true,
+    "text_inputs": true,
+    "processes": true,
+    "file_handles": true,
+    "usn_journal": true,
+    "terminal_history": true
+  },
+  "privacy": {
+    "excluded_processes": [
+      "KeePass.exe",
+      "KeePassXC.exe",
+      "1Password.exe",
+      "Bitwarden.exe",
+      "KeeperSecurity.exe",
+      "Dashlane.exe",
+      "LogMeIn.exe"
+    ],
+    "excluded_title_keywords": [
+      "密码",
+      "password",
+      "支付",
+      "银行",
+      "密钥"
+    ],
+    "excluded_path_keywords": [
+      "\\AppData\\",
+      "\\node_modules\\",
+      "\\.venv\\",
+      "\\site-packages\\",
+      "\\Program Files\\",
+      "\\Windows\\",
+      "\\操作纪要\\"
+    ],
+    "max_text_chars": 4000,
+    "max_hash_mb": 64
+  },
+  "timing": {
+    "mouse_activity_gap_ms": 1800,
+    "mouse_activity_max_ms": 30000,
+    "scroll_burst_gap_ms": 500,
+    "text_quiet_ms": 1600,
+    "window_poll_ms": 300,
+    "process_poll_ms": 1200,
+    "uia_poll_ms": 800,
+    "file_poll_ms": 1600,
+    "usn_poll_ms": 900,
+    "usn_coalesce_ms": 1100,
+    "hash_debounce_ms": 1400
+  },
+  "files": {
+    "extra_roots": [],
+    "excluded_extensions": [
+      ".tmp",
+      ".temp",
+      ".cache",
+      ".log",
+      ".etl",
+      ".pdb",
+      ".dll",
+      ".exe",
+      ".sys"
+    ],
+    "max_polled_pids": 3,
+    "max_polled_handles": 450,
+    "handle_backoff_factor": 50,
+    "recent_min_interval_ms": 700
+  },
+  "viewer": {
+    "hide_mouse_activity": true,
+    "theme": "midnight"
+  }
+}

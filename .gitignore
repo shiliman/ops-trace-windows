@@ -1,0 +1,17 @@
+# 运行数据与构建产物，不进仓库
+data/
+build/
+dist/
+qa_run/
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.spec
+*.log
+*.jsonl
+
+# 本地临时文件
+.idea/
+.vscode/
+*.tmp
